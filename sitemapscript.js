@@ -38,6 +38,7 @@ var urls = [
   "https://discord.gg/gnDVaZF53h",
   "https://www.reddit.com/r/47thSociety",
   "https://d474com.wordpress.com/",
+  "https://xombieboogie.github.io"
 ];
 
 function randomLink() {
